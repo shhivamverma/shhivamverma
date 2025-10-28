@@ -27,6 +27,13 @@ I enjoy building full-stack web applications and continuously learning new techn
 
 ---
 
+## 🏆 Competitive Programming
+I love solving algorithmic challenges and improving my problem-solving skills on Codeforces.  
+
+[![Codeforces](https://img.shields.io/badge/Codeforces-445f9d?style=for-the-badge&logo=codeforces)](https://codeforces.com/profile/shhivam006)
+
+---
+
 ## 📊 GitHub Stats
 ![Shivam's GitHub stats](https://github-readme-stats.vercel.app/api?username=shhivamverma&show_icons=true&theme=tokyonight)
 
