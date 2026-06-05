@@ -43,10 +43,11 @@ I love solving algorithmic challenges and improving my problem-solving skills on
 
 ## 📊 GitHub Stats
 
-![Shivam's GitHub stats](https://github-readme-stats-sigma-five.vercel.app/api?username=shhivamverma&show_icons=true&theme=radical)
+![GitHub Stats](https://github-readme-stats-sigma-five.vercel.app/api?username=shhivamverma&show_icons=true&theme=radical)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=shhivamverma&theme=radical&hide_border=true)
 
 ![Top Languages](https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=shhivamverma&layout=compact&theme=radical)
-
 ---
 
 ## 🚀 Let's Connect!
