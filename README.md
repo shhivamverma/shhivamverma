@@ -38,6 +38,8 @@ I love solving algorithmic challenges and improving my problem-solving skills on
 
 [![Shivam's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=shhivamverma&theme=react-dark)](https://github.com/shhivamverma)
 
+[![Shivam's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=shhivamverma&bg_color=0d1117&color=00ff99&line=00ff99&point=ffffff&area=true&hide_border=true)](https://github.com/shhivamverma)
+
 ---
 
 ## 📊 GitHub Stats
