@@ -45,9 +45,20 @@ I love solving algorithmic challenges and improving my problem-solving skills on
 
 ![GitHub Stats](https://github-readme-stats-sigma-five.vercel.app/api?username=shhivamverma&show_icons=true&theme=radical)
 
-![GitHub Streak](https://streak-stats.demolab.com?user=shhivamverma&theme=radical&hide_border=true)
 
 ![Top Languages](https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=shhivamverma&layout=compact&theme=radical)
+---
+
+## 🏆 GitHub Trophies
+
+[![trophy](https://github-profile-trophy.vercel.app/?username=shhivamverma&theme=radical&no-frame=true&margin-w=15)](https://github.com/ryo-ma/github-profile-trophy)
+
+---
+
+## 👀 Profile Views
+
+![](https://komarev.com/ghpvc/?username=shhivamverma&color=blueviolet)
+
 ---
 
 ## 🚀 Let's Connect!
