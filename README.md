@@ -42,9 +42,11 @@ I love solving algorithmic challenges and improving my problem-solving skills on
 ---
 
 ## 📊 GitHub Stats
-![Shivam's GitHub stats](https://github-readme-stats.vercel.app/api?username=shhivamverma&show_icons=true&theme=tokyonight)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=shhivamverma&layout=compact&theme=tokyonight)
+
+![Shivam's GitHub stats](https://github-readme-stats.vercel.app/api?username=shhivamverma&show_icons=true&theme=radical)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=shhivamverma&layout=compact&theme=radical)
 
 ---
 
