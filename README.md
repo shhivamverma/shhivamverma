@@ -8,7 +8,7 @@
 
 ---
 
-## 🧠 About Me
+## 🧠 About Mec
 I'm a 2nd Year B.Tech student at LNMIIT Jaipur and a passionate Web Developer and Competitive Programmer who loves solving real-world problems with clean and efficient code.  
 I enjoy building full-stack web applications and continuously learning new technologies to level up my skills.
 
@@ -36,15 +36,15 @@ I love solving algorithmic challenges and improving my problem-solving skills on
 
 ## 📈 Contribution Graph
 
-
-[![Shivam's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=shhivamverma&bg_color=0d1117&color=00ff99&line=00ff99&point=ffffff&area=true&hide_border=true)](https://github.com/shhivamverma)
-
+[![Shivam's GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=shhivamverma&bg_color=0d1117&color=00ff99&line=00ff99&point=ffffff&area=true&hide_border=true)](https://github.com/shhivamverma)
 ---
 
 ## 📊 GitHub Stats
 
-![GitHub Stats](https://github-readme-stats-sigma-five.vercel.app/api?username=shhivamverma&show_icons=true&theme=radical)
-
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=shhivamverma&show_icons=true&theme=radical&hide_border=true&count_private=true" height="180"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shhivamverma&layout=compact&theme=radical&hide_border=true" height="180"/>
+</p>
 
 ![Top Languages](https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=shhivamverma&layout=compact&theme=radical)
 ---
@@ -57,8 +57,9 @@ I love solving algorithmic challenges and improving my problem-solving skills on
 
 ## 👀 Profile Views
 
-![](https://komarev.com/ghpvc/?username=shhivamverma&color=blueviolet)
-
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=shhivamverma&label=Profile%20Views&color=blueviolet&style=flat" />
+</p>
 ---
 
 ## 🚀 Let's Connect!
