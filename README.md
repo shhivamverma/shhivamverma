@@ -8,7 +8,7 @@
 
 ---
 
-## 🧠 About Mec
+## 🧠 About Me
 I'm a 2nd Year B.Tech student at LNMIIT Jaipur and a passionate Web Developer and Competitive Programmer who loves solving real-world problems with clean and efficient code.  
 I enjoy building full-stack web applications and continuously learning new technologies to level up my skills.
 
